@@ -1,0 +1,13 @@
+# Cross-disciplinary STEM and the humanities
+
+> 交叉热门学科技术与 STEM 人文化：AI、基因组、气候、量子等与人文交叉领域，每卡附证据状态与一手来源。
+
+Updated three times daily. Each card: definition, institutional signal, open question, evidence badge (strong/medium/watch), primary source link. Facts, interpretation and open questions are kept separate.
+
+## Pages
+- [de](https://camille-ardor.github.io/de/)
+- [fr](https://camille-ardor.github.io/fr/)
+- [zh](https://camille-ardor.github.io/zh/)
+- [en](https://camille-ardor.github.io/en/)
+- [ja](https://camille-ardor.github.io/ja/)
+- [es](https://camille-ardor.github.io/es/)
